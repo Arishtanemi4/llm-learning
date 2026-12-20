@@ -1,6 +1,13 @@
 # graft's local graph cache — regenerable, not committed (run `graft build`).
 /graft/
-/data/tinyshakespeare/
-/.claude/
+/data/
+runs/
 
+/.claude/
+*.pt
+*.bin
+__pycache__/
+.pytest_cache/
+
+.ignore
 .mcp.json

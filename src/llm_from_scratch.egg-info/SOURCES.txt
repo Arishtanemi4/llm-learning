@@ -1,0 +1,6 @@
+pyproject.toml
+src/llm/__init__.py
+src/llm_from_scratch.egg-info/PKG-INFO
+src/llm_from_scratch.egg-info/SOURCES.txt
+src/llm_from_scratch.egg-info/dependency_links.txt
+src/llm_from_scratch.egg-info/top_level.txt
