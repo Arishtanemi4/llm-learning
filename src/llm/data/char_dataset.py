@@ -87,6 +87,9 @@ def main():
     print("x: ", x)
     print("y: ", y)
 
+    assert decode(encode(text[:500], stoi), itos) == text[:500]
+    assert len(train_data) + len(test_data) == len(text)
+
 
 if __name__ == "__main__":
     main()
